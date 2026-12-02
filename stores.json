@@ -1,5 +1,5 @@
 {
-  "count": 1956,
+  "count": 1953,
   "source": "https://production-api.hubbed.com.au/v1/hubbed/storelocations",
   "stores": [
     {
@@ -2131,116 +2131,6 @@
       "storeIcon": null,
       "storeType": "Community",
       "timezone": "AEDT"
-    },
-    {
-      "address": {
-        "city": "Carlisle",
-        "country": "Australia",
-        "postcode": "6101",
-        "state": "WA",
-        "street1": "14 Archer St",
-        "street2": null
-      },
-      "availableDelivery": null,
-      "businessHours": [
-        {
-          "close_time": "Closed",
-          "day": "Sunday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "17:30",
-          "day": "Monday",
-          "open_time": "07:30"
-        },
-        {
-          "close_time": "17:30",
-          "day": "Tuesday",
-          "open_time": "07:30"
-        },
-        {
-          "close_time": "17:30",
-          "day": "Wednesday",
-          "open_time": "07:30"
-        },
-        {
-          "close_time": "17:30",
-          "day": "Thursday",
-          "open_time": "07:30"
-        },
-        {
-          "close_time": "17:30",
-          "day": "Friday",
-          "open_time": "07:30"
-        },
-        {
-          "close_time": "13:00",
-          "day": "Saturday",
-          "open_time": "07:30"
-        }
-      ],
-      "channel": {
-        "active": false,
-        "channel_id": 6,
-        "channel_name": "Community",
-        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
-        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
-        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
-      },
-      "courier": null,
-      "droplocation_id": 2355,
-      "enabled": true,
-      "hubbedlocation_id": 2355,
-      "lastModifiedDate": null,
-      "latitude": -31.9765419,
-      "locationCourierData": null,
-      "locationType": {
-        "id": 1,
-        "name": "Newsagent"
-      },
-      "longitude": 115.9134914,
-      "name": "Archer Street Newsagency",
-      "offset": "+08:00",
-      "openingDays": null,
-      "operatingHours": "Sun: Closed, Mon: 07:30-17:30, Tue: 07:30-17:30, Wed: 07:30-17:30, Thu: 07:30-17:30, Fri: 07:30-17:30, Sat: 07:30-13:00",
-      "packingEnabled": false,
-      "phone": "08 9361 1719",
-      "printingEnabled": false,
-      "products": [
-        {
-          "id": 1,
-          "productname": "Click and Collect",
-          "status": true
-        },
-        {
-          "id": 3,
-          "productname": "Missed Delivery",
-          "status": true
-        },
-        {
-          "id": 4,
-          "productname": "Return",
-          "status": true
-        },
-        {
-          "id": 5,
-          "productname": "Send",
-          "status": true
-        }
-      ],
-      "service_type": null,
-      "services": [
-        {
-          "id": 2,
-          "name": "Over the counter"
-        }
-      ],
-      "showonmap": true,
-      "special_instructions": "",
-      "storeDlb": "AU001699",
-      "storeIcon": null,
-      "storeType": "Community",
-      "timezone": "AWST"
     },
     {
       "address": {
@@ -201807,196 +201697,6 @@
     },
     {
       "address": {
-        "city": "Forest Hill",
-        "country": "Australia",
-        "postcode": "3131",
-        "state": "VIC",
-        "street1": "260 Canterbury Road",
-        "street2": null
-      },
-      "availableDelivery": null,
-      "businessHours": [
-        {
-          "close_time": "Closed",
-          "day": "Monday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Tuesday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Wednesday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Thursday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Friday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Saturday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Sunday",
-          "open_time": "Closed"
-        }
-      ],
-      "channel": {
-        "active": false,
-        "channel_id": 6,
-        "channel_name": "Community",
-        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
-        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
-        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
-      },
-      "courier": null,
-      "droplocation_id": 20296,
-      "enabled": true,
-      "hubbedlocation_id": 20296,
-      "lastModifiedDate": null,
-      "latitude": -37.8343459,
-      "locationCourierData": null,
-      "locationType": {
-        "id": 8,
-        "name": "Other"
-      },
-      "longitude": 145.1636973,
-      "name": "24Xpress Forest Hill Chase Lockerpoint",
-      "offset": null,
-      "openingDays": null,
-      "operatingHours": "Mon: Closed, Tue: Closed, Wed: Closed, Thu: Closed, Fri: Closed, Sat: Closed, Sun: Closed",
-      "packingEnabled": false,
-      "phone": "1300482233",
-      "printingEnabled": false,
-      "products": [
-        {
-          "id": 3,
-          "productname": "Missed Delivery",
-          "status": true
-        }
-      ],
-      "service_type": null,
-      "services": [
-        {
-          "id": 2,
-          "name": "Over the counter"
-        }
-      ],
-      "showonmap": true,
-      "special_instructions": "",
-      "storeDlb": "AU009380",
-      "storeIcon": null,
-      "storeType": "Last K Lockers",
-      "timezone": null
-    },
-    {
-      "address": {
-        "city": "Tullamarine",
-        "country": "Australia",
-        "postcode": "3045",
-        "state": "VIC",
-        "street1": "11 Steele Way",
-        "street2": ""
-      },
-      "availableDelivery": null,
-      "businessHours": [
-        {
-          "close_time": "Closed",
-          "day": "Monday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Tuesday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Wednesday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Thursday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Friday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Saturday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Sunday",
-          "open_time": "Closed"
-        }
-      ],
-      "channel": {
-        "active": false,
-        "channel_id": 6,
-        "channel_name": "Community",
-        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
-        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
-        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
-      },
-      "courier": null,
-      "droplocation_id": 20297,
-      "enabled": true,
-      "hubbedlocation_id": 20297,
-      "lastModifiedDate": null,
-      "latitude": -37.6969654,
-      "locationCourierData": null,
-      "locationType": {
-        "id": 8,
-        "name": "Other"
-      },
-      "longitude": 144.8601193,
-      "name": "TGE Melbourne Airport Lockerpoint",
-      "offset": null,
-      "openingDays": null,
-      "operatingHours": "Mon: Closed, Tue: Closed, Wed: Closed, Thu: Closed, Fri: Closed, Sat: Closed, Sun: Closed",
-      "packingEnabled": false,
-      "phone": "1300482233",
-      "printingEnabled": false,
-      "products": [
-        {
-          "id": 3,
-          "productname": "Missed Delivery",
-          "status": true
-        }
-      ],
-      "service_type": null,
-      "services": [
-        {
-          "id": 2,
-          "name": "Over the counter"
-        }
-      ],
-      "showonmap": true,
-      "special_instructions": "",
-      "storeDlb": "AU009381",
-      "storeIcon": null,
-      "storeType": "Last K Lockers",
-      "timezone": null
-    },
-    {
-      "address": {
         "city": "Toowoomba",
         "country": "Australia",
         "postcode": "4350",
@@ -204102,101 +203802,6 @@
     },
     {
       "address": {
-        "city": "Craigieburn",
-        "country": "Australia",
-        "postcode": "3064",
-        "state": "VIC",
-        "street1": "500 Craigieburn Road",
-        "street2": null
-      },
-      "availableDelivery": null,
-      "businessHours": [
-        {
-          "close_time": "17:00",
-          "day": "Monday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Tuesday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Wednesday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Thursday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Friday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Saturday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Sunday",
-          "open_time": "Closed"
-        }
-      ],
-      "channel": {
-        "active": false,
-        "channel_id": 6,
-        "channel_name": "Community",
-        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
-        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
-        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
-      },
-      "courier": null,
-      "droplocation_id": 20661,
-      "enabled": true,
-      "hubbedlocation_id": 20661,
-      "lastModifiedDate": null,
-      "latitude": -37.5909882,
-      "locationCourierData": null,
-      "locationType": {
-        "id": 8,
-        "name": "Other"
-      },
-      "longitude": 144.8935368,
-      "name": "Bp Craigieburn Lockerpoint",
-      "offset": null,
-      "openingDays": null,
-      "operatingHours": "Mon: 09:00-17:00, Tue: 09:00-17:00, Wed: 09:00-17:00, Thu: 09:00-17:00, Fri: 09:00-17:00, Sat: Closed, Sun: Closed",
-      "packingEnabled": false,
-      "phone": "1300482233",
-      "printingEnabled": false,
-      "products": [
-        {
-          "id": 3,
-          "productname": "Missed Delivery",
-          "status": true
-        }
-      ],
-      "service_type": null,
-      "services": [
-        {
-          "id": 2,
-          "name": "Over the counter"
-        }
-      ],
-      "showonmap": true,
-      "special_instructions": "",
-      "storeDlb": "AU009420",
-      "storeIcon": null,
-      "storeType": "Last K Lockers",
-      "timezone": null
-    },
-    {
-      "address": {
         "city": "Karratha",
         "country": "Australia",
         "postcode": "6714",
@@ -204791,6 +204396,101 @@
       "showonmap": true,
       "special_instructions": "",
       "storeDlb": "AU009429",
+      "storeIcon": null,
+      "storeType": "Independent",
+      "timezone": null
+    },
+    {
+      "address": {
+        "city": "Broome",
+        "country": "Australia",
+        "postcode": "6725",
+        "state": "WA",
+        "street1": "2 Decastella Street",
+        "street2": null
+      },
+      "availableDelivery": null,
+      "businessHours": [
+        {
+          "close_time": "17:00",
+          "day": "Monday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Tuesday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Wednesday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Thursday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Friday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Saturday",
+          "open_time": "Closed"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Sunday",
+          "open_time": "Closed"
+        }
+      ],
+      "channel": {
+        "active": false,
+        "channel_id": 6,
+        "channel_name": "Community",
+        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
+        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
+        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
+      },
+      "courier": null,
+      "droplocation_id": 20892,
+      "enabled": true,
+      "hubbedlocation_id": 20892,
+      "lastModifiedDate": null,
+      "latitude": -17.96182,
+      "locationCourierData": null,
+      "locationType": {
+        "id": 8,
+        "name": "Other"
+      },
+      "longitude": 122.236998,
+      "name": "Kimberley Freight Services Pty Ltd",
+      "offset": null,
+      "openingDays": null,
+      "operatingHours": "Mon: 09:00-17:00, Tue: 09:00-17:00, Wed: 09:00-17:00, Thu: 09:00-17:00, Fri: 09:00-17:00, Sat: Closed, Sun: Closed",
+      "packingEnabled": false,
+      "phone": "1300482233",
+      "printingEnabled": false,
+      "products": [
+        {
+          "id": 3,
+          "productname": "Missed Delivery",
+          "status": true
+        }
+      ],
+      "service_type": null,
+      "services": [
+        {
+          "id": 2,
+          "name": "Over the counter"
+        }
+      ],
+      "showonmap": true,
+      "special_instructions": "",
+      "storeDlb": "AU009430",
       "storeIcon": null,
       "storeType": "Independent",
       "timezone": null
