@@ -1,5 +1,5 @@
 {
-  "count": 1953,
+  "count": 1952,
   "source": "https://production-api.hubbed.com.au/v1/hubbed/storelocations",
   "stores": [
     {
@@ -35260,23 +35260,13 @@
       },
       "longitude": 153.0200927,
       "name": "MBE Archerfield",
-      "offset": "+10:00",
+      "offset": null,
       "openingDays": null,
       "operatingHours": "Sun: Closed, Mon: 09:00-15:00, Tue: 09:00-15:00, Wed: 09:00-15:00, Thu: 09:00-15:00, Fri: 09:00-15:00, Sat: Closed",
       "packingEnabled": false,
       "phone": "1300482233",
       "printingEnabled": false,
       "products": [
-        {
-          "id": 1,
-          "productname": "Click and Collect",
-          "status": true
-        },
-        {
-          "id": 3,
-          "productname": "Missed Delivery",
-          "status": true
-        },
         {
           "id": 4,
           "productname": "Return",
@@ -35300,7 +35290,7 @@
       "storeDlb": "AU004617",
       "storeIcon": null,
       "storeType": "Community",
-      "timezone": "AEST"
+      "timezone": null
     },
     {
       "address": {
@@ -47168,7 +47158,7 @@
         "country": "Australia",
         "postcode": "3630",
         "state": "VIC",
-        "street1": "155-157 High Street",
+        "street1": "Shed 2/13 Industrial Road",
         "street2": null
       },
       "availableDelivery": null,
@@ -47222,13 +47212,13 @@
       "enabled": true,
       "hubbedlocation_id": 3594,
       "lastModifiedDate": null,
-      "latitude": -36.381224,
+      "latitude": -36.3644481,
       "locationCourierData": null,
       "locationType": {
         "id": 7,
         "name": "Printing & Logistics"
       },
-      "longitude": 145.4040376,
+      "longitude": 145.4219426,
       "name": "PACK & SEND Shepparton",
       "offset": "+11:00",
       "openingDays": null,
@@ -61984,111 +61974,6 @@
     },
     {
       "address": {
-        "city": "Ulverstone",
-        "country": "Australia",
-        "postcode": "7315",
-        "state": "TAS",
-        "street1": "65 Reibey Street",
-        "street2": null
-      },
-      "availableDelivery": null,
-      "businessHours": [
-        {
-          "close_time": "12:00",
-          "day": "Sunday",
-          "open_time": "06:00"
-        },
-        {
-          "close_time": "16:00",
-          "day": "Monday",
-          "open_time": "06:30"
-        },
-        {
-          "close_time": "16:00",
-          "day": "Tuesday",
-          "open_time": "06:30"
-        },
-        {
-          "close_time": "16:00",
-          "day": "Wednesday",
-          "open_time": "06:30"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Thursday",
-          "open_time": "06:30"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Friday",
-          "open_time": "06:30"
-        },
-        {
-          "close_time": "12:00",
-          "day": "Saturday",
-          "open_time": "06:30"
-        }
-      ],
-      "channel": {
-        "active": false,
-        "channel_id": 6,
-        "channel_name": "Community",
-        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
-        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
-        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
-      },
-      "courier": null,
-      "droplocation_id": 3859,
-      "enabled": true,
-      "hubbedlocation_id": 3859,
-      "lastModifiedDate": null,
-      "latitude": -41.1571936,
-      "locationCourierData": null,
-      "locationType": {
-        "id": 1,
-        "name": "Newsagent"
-      },
-      "longitude": 146.1728187,
-      "name": "Ulverstone newsagency",
-      "offset": "+11:00",
-      "openingDays": null,
-      "operatingHours": "Sun: 06:00-12:00, Mon: 06:30-16:00, Tue: 06:30-16:00, Wed: 06:30-16:00, Thu: 06:30-17:00, Fri: 06:30-17:00, Sat: 06:30-12:00",
-      "packingEnabled": false,
-      "phone": "1300482233",
-      "printingEnabled": false,
-      "products": [
-        {
-          "id": 1,
-          "productname": "Click and Collect",
-          "status": true
-        },
-        {
-          "id": 3,
-          "productname": "Missed Delivery",
-          "status": true
-        },
-        {
-          "id": 5,
-          "productname": "Send",
-          "status": true
-        }
-      ],
-      "service_type": null,
-      "services": [
-        {
-          "id": 2,
-          "name": "Over the counter"
-        }
-      ],
-      "showonmap": true,
-      "special_instructions": "",
-      "storeDlb": "AU000829",
-      "storeIcon": null,
-      "storeType": "Community",
-      "timezone": "AEDT"
-    },
-    {
-      "address": {
         "city": "Woolooware",
         "country": "Australia",
         "postcode": "2230",
@@ -67255,11 +67140,6 @@
         {
           "id": 3,
           "productname": "Missed Delivery",
-          "status": true
-        },
-        {
-          "id": 5,
-          "productname": "Send",
           "status": true
         }
       ],
@@ -147320,6 +147200,16 @@
           "id": 3,
           "productname": "Missed Delivery",
           "status": true
+        },
+        {
+          "id": 4,
+          "productname": "Return",
+          "status": true
+        },
+        {
+          "id": 5,
+          "productname": "Send",
+          "status": true
         }
       ],
       "service_type": null,
@@ -192597,39 +192487,39 @@
       "availableDelivery": null,
       "businessHours": [
         {
-          "close_time": "Closed",
+          "close_time": "12:00",
           "day": "Sunday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Monday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Tuesday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Wednesday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Thursday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Friday",
-          "open_time": "09:00"
+          "open_time": "07:00"
         },
         {
           "close_time": "Closed",
-          "day": "Saturday",
+          "day": "Monday",
           "open_time": "Closed"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Tuesday",
+          "open_time": "Closed"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Wednesday",
+          "open_time": "07:00"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Thursday",
+          "open_time": "07:00"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Friday",
+          "open_time": "07:00"
+        },
+        {
+          "close_time": "14:00",
+          "day": "Saturday",
+          "open_time": "07:00"
         }
       ],
       "channel": {
@@ -192655,7 +192545,7 @@
       "name": "Torrens News And Lotto Agency",
       "offset": "+11:00",
       "openingDays": null,
-      "operatingHours": "Sun: Closed, Mon: 09:00-17:00, Tue: 09:00-17:00, Wed: 09:00-17:00, Thu: 09:00-17:00, Fri: 09:00-17:00, Sat: Closed",
+      "operatingHours": "Sun: 07:00-12:00, Mon: Closed, Tue: Closed, Wed: 07:00-18:00, Thu: 07:00-18:00, Fri: 07:00-18:00, Sat: 07:00-14:00",
       "packingEnabled": false,
       "phone": "1300482233",
       "printingEnabled": false,
