@@ -1,5 +1,5 @@
 {
-  "count": 1946,
+  "count": 1948,
   "source": "https://production-api.hubbed.com.au/v1/hubbed/storelocations",
   "stores": [
     {
@@ -718,6 +718,106 @@
       "showonmap": true,
       "special_instructions": "",
       "storeDlb": "LOC001652",
+      "storeIcon": null,
+      "storeType": "Other",
+      "timezone": "(GMT+10:00) Sydney --Australia/Sydney"
+    },
+    {
+      "address": {
+        "city": "SEAFORD MEADOWS",
+        "country": "Australia",
+        "postcode": "5169",
+        "state": "SA",
+        "street1": "31 Seaford Rd",
+        "street2": ""
+      },
+      "availableDelivery": null,
+      "businessHours": [
+        {
+          "close_time": "Closed",
+          "day": "Monday",
+          "open_time": "Closed"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Tuesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Wednesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Thursday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Friday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Saturday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "16:00",
+          "day": "Sunday",
+          "open_time": "10:00"
+        }
+      ],
+      "channel": {
+        "active": false,
+        "channel_id": 6,
+        "channel_name": "Community",
+        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
+        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
+        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
+      },
+      "courier": null,
+      "droplocation_id": 1658,
+      "enabled": true,
+      "hubbedlocation_id": 1658,
+      "lastModifiedDate": null,
+      "latitude": -35.1795421,
+      "locationCourierData": null,
+      "locationType": {
+        "id": 8,
+        "name": "Other"
+      },
+      "longitude": 138.4898159,
+      "name": "Kennards Seaford Meadows Parcelpoint",
+      "offset": null,
+      "openingDays": null,
+      "operatingHours": "Mon: Closed, Tue: 08:30-18:00, Wed: 08:30-18:00, Thu: 08:30-18:00, Fri: 08:30-18:00, Sat: 09:00-17:00, Sun: 10:00-16:00",
+      "packingEnabled": false,
+      "phone": "1300482233",
+      "printingEnabled": false,
+      "products": [
+        {
+          "id": 1,
+          "productname": "Click and Collect",
+          "status": true
+        },
+        {
+          "id": 4,
+          "productname": "Return",
+          "status": true
+        }
+      ],
+      "service_type": null,
+      "services": [
+        {
+          "id": 2,
+          "name": "Over the counter"
+        }
+      ],
+      "showonmap": true,
+      "special_instructions": "",
+      "storeDlb": "LOC001658",
       "storeIcon": null,
       "storeType": "Other",
       "timezone": "(GMT+10:00) Sydney --Australia/Sydney"
@@ -34296,6 +34396,16 @@
           "id": 3,
           "productname": "Missed Delivery",
           "status": true
+        },
+        {
+          "id": 4,
+          "productname": "Return",
+          "status": true
+        },
+        {
+          "id": 5,
+          "productname": "Send",
+          "status": true
         }
       ],
       "service_type": null,
@@ -35194,106 +35304,6 @@
     },
     {
       "address": {
-        "city": "Archerfield",
-        "country": "Australia",
-        "postcode": "4108",
-        "state": "QLD",
-        "street1": "30D, 121 Kerry Rd",
-        "street2": null
-      },
-      "availableDelivery": null,
-      "businessHours": [
-        {
-          "close_time": "Closed",
-          "day": "Sunday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "15:00",
-          "day": "Monday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "15:00",
-          "day": "Tuesday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "15:00",
-          "day": "Wednesday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "15:00",
-          "day": "Thursday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "15:00",
-          "day": "Friday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Saturday",
-          "open_time": "Closed"
-        }
-      ],
-      "channel": {
-        "active": false,
-        "channel_id": 6,
-        "channel_name": "Community",
-        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
-        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
-        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
-      },
-      "courier": null,
-      "droplocation_id": 3188,
-      "enabled": true,
-      "hubbedlocation_id": 3188,
-      "lastModifiedDate": null,
-      "latitude": -27.5712987,
-      "locationCourierData": null,
-      "locationType": {
-        "id": 7,
-        "name": "Printing & Logistics"
-      },
-      "longitude": 153.0200927,
-      "name": "MBE Archerfield",
-      "offset": null,
-      "openingDays": null,
-      "operatingHours": "Sun: Closed, Mon: 09:00-15:00, Tue: 09:00-15:00, Wed: 09:00-15:00, Thu: 09:00-15:00, Fri: 09:00-15:00, Sat: Closed",
-      "packingEnabled": false,
-      "phone": "1300482233",
-      "printingEnabled": false,
-      "products": [
-        {
-          "id": 4,
-          "productname": "Return",
-          "status": true
-        },
-        {
-          "id": 5,
-          "productname": "Send",
-          "status": true
-        }
-      ],
-      "service_type": null,
-      "services": [
-        {
-          "id": 2,
-          "name": "Over the counter"
-        }
-      ],
-      "showonmap": true,
-      "special_instructions": "xmas closure",
-      "storeDlb": "AU004617",
-      "storeIcon": null,
-      "storeType": "Community",
-      "timezone": null
-    },
-    {
-      "address": {
         "city": "Neutral Bay",
         "country": "Australia",
         "postcode": "2089",
@@ -35396,6 +35406,106 @@
       "storeIcon": null,
       "storeType": "Community",
       "timezone": "AEDT"
+    },
+    {
+      "address": {
+        "city": "West End",
+        "country": "Australia",
+        "postcode": "4101",
+        "state": "QLD",
+        "street1": "3/156 Boundary St",
+        "street2": null
+      },
+      "availableDelivery": null,
+      "businessHours": [
+        {
+          "close_time": "Closed",
+          "day": "Sunday",
+          "open_time": "Closed"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Monday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Tuesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Wednesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Thursday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Friday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Saturday",
+          "open_time": "Closed"
+        }
+      ],
+      "channel": {
+        "active": false,
+        "channel_id": 6,
+        "channel_name": "Community",
+        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
+        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
+        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
+      },
+      "courier": null,
+      "droplocation_id": 3198,
+      "enabled": true,
+      "hubbedlocation_id": 3198,
+      "lastModifiedDate": null,
+      "latitude": -27.4812677,
+      "locationCourierData": null,
+      "locationType": {
+        "id": 7,
+        "name": "Printing & Logistics"
+      },
+      "longitude": 153.0123116,
+      "name": "MBE West End",
+      "offset": "+10:00",
+      "openingDays": null,
+      "operatingHours": "Sun: Closed, Mon: 08:30-17:00, Tue: 08:30-17:00, Wed: 08:30-17:00, Thu: 08:30-17:00, Fri: 08:30-17:00, Sat: Closed",
+      "packingEnabled": false,
+      "phone": "1300482233",
+      "printingEnabled": false,
+      "products": [
+        {
+          "id": 4,
+          "productname": "Return",
+          "status": true
+        },
+        {
+          "id": 5,
+          "productname": "Send",
+          "status": true
+        }
+      ],
+      "service_type": null,
+      "services": [
+        {
+          "id": 2,
+          "name": "Over the counter"
+        }
+      ],
+      "showonmap": true,
+      "special_instructions": "",
+      "storeDlb": "AU003372",
+      "storeIcon": null,
+      "storeType": "Community",
+      "timezone": "AEST"
     },
     {
       "address": {
@@ -52288,6 +52398,116 @@
       "showonmap": true,
       "special_instructions": "",
       "storeDlb": "AU004585",
+      "storeIcon": null,
+      "storeType": "Community",
+      "timezone": "AEDT"
+    },
+    {
+      "address": {
+        "city": "Rose Bay",
+        "country": "Australia",
+        "postcode": "2029",
+        "state": "NSW",
+        "street1": "803 New South Head Rd",
+        "street2": null
+      },
+      "availableDelivery": null,
+      "businessHours": [
+        {
+          "close_time": "12:00",
+          "day": "Sunday",
+          "open_time": "07:00"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Monday",
+          "open_time": "06:00"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Tuesday",
+          "open_time": "06:00"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Wednesday",
+          "open_time": "06:00"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Thursday",
+          "open_time": "06:00"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Friday",
+          "open_time": "06:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Saturday",
+          "open_time": "06:00"
+        }
+      ],
+      "channel": {
+        "active": false,
+        "channel_id": 6,
+        "channel_name": "Community",
+        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
+        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
+        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
+      },
+      "courier": null,
+      "droplocation_id": 3685,
+      "enabled": true,
+      "hubbedlocation_id": 3685,
+      "lastModifiedDate": null,
+      "latitude": -33.870053,
+      "locationCourierData": null,
+      "locationType": {
+        "id": 1,
+        "name": "Newsagent"
+      },
+      "longitude": 151.269765,
+      "name": "Rose Bay Newsagency",
+      "offset": "+11:00",
+      "openingDays": null,
+      "operatingHours": "Sun: 07:00-12:00, Mon: 06:00-18:00, Tue: 06:00-18:00, Wed: 06:00-18:00, Thu: 06:00-18:00, Fri: 06:00-18:00, Sat: 06:00-17:00",
+      "packingEnabled": false,
+      "phone": "0293717376",
+      "printingEnabled": false,
+      "products": [
+        {
+          "id": 1,
+          "productname": "Click and Collect",
+          "status": true
+        },
+        {
+          "id": 3,
+          "productname": "Missed Delivery",
+          "status": true
+        },
+        {
+          "id": 4,
+          "productname": "Return",
+          "status": true
+        },
+        {
+          "id": 5,
+          "productname": "Send",
+          "status": true
+        }
+      ],
+      "service_type": null,
+      "services": [
+        {
+          "id": 2,
+          "name": "Over the counter"
+        }
+      ],
+      "showonmap": true,
+      "special_instructions": "",
+      "storeDlb": "AU001286",
       "storeIcon": null,
       "storeType": "Community",
       "timezone": "AEDT"
@@ -95044,6 +95264,106 @@
     },
     {
       "address": {
+        "city": "BOX HILL",
+        "country": "Australia",
+        "postcode": "2765",
+        "state": "NSW",
+        "street1": "4 Terry Rd",
+        "street2": null
+      },
+      "availableDelivery": null,
+      "businessHours": [
+        {
+          "close_time": "Closed",
+          "day": "Monday",
+          "open_time": "Closed"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Tuesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Wednesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Thursday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Friday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Saturday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "16:00",
+          "day": "Sunday",
+          "open_time": "10:00"
+        }
+      ],
+      "channel": {
+        "active": false,
+        "channel_id": 6,
+        "channel_name": "Community",
+        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
+        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
+        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
+      },
+      "courier": null,
+      "droplocation_id": 5975,
+      "enabled": true,
+      "hubbedlocation_id": 5975,
+      "lastModifiedDate": null,
+      "latitude": -33.6591415,
+      "locationCourierData": null,
+      "locationType": {
+        "id": 6,
+        "name": "Self Storage"
+      },
+      "longitude": 150.8945358,
+      "name": "Kennards Self Storage Box Hill Parcelpoint",
+      "offset": null,
+      "openingDays": null,
+      "operatingHours": "Mon: Closed, Tue: 08:30-18:00, Wed: 08:30-18:00, Thu: 08:30-18:00, Fri: 08:30-18:00, Sat: 09:00-17:00, Sun: 10:00-16:00",
+      "packingEnabled": false,
+      "phone": "0286103750",
+      "printingEnabled": false,
+      "products": [
+        {
+          "id": 1,
+          "productname": "Click and Collect",
+          "status": true
+        },
+        {
+          "id": 4,
+          "productname": "Return",
+          "status": true
+        }
+      ],
+      "service_type": null,
+      "services": [
+        {
+          "id": 2,
+          "name": "Over the counter"
+        }
+      ],
+      "showonmap": true,
+      "special_instructions": "",
+      "storeDlb": "LOC005975",
+      "storeIcon": null,
+      "storeType": "Other",
+      "timezone": "(GMT+10:00) Sydney --Australia/Sydney"
+    },
+    {
+      "address": {
         "city": "Kareela",
         "country": "Australia",
         "postcode": "2232",
@@ -115676,106 +115996,6 @@
       "storeIcon": null,
       "storeType": "Community",
       "timezone": "AEST"
-    },
-    {
-      "address": {
-        "city": "Sydney",
-        "country": "Australia",
-        "postcode": "2000",
-        "state": "NSW",
-        "street1": "Ground Floor, 97-99 Bathurst St",
-        "street2": null
-      },
-      "availableDelivery": null,
-      "businessHours": [
-        {
-          "close_time": "Closed",
-          "day": "Sunday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Monday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Tuesday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Wednesday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Thursday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Friday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Saturday",
-          "open_time": "Closed"
-        }
-      ],
-      "channel": {
-        "active": false,
-        "channel_id": 6,
-        "channel_name": "Community",
-        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
-        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
-        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
-      },
-      "courier": null,
-      "droplocation_id": 7520,
-      "enabled": true,
-      "hubbedlocation_id": 7520,
-      "lastModifiedDate": null,
-      "latitude": -33.874282,
-      "locationCourierData": null,
-      "locationType": {
-        "id": 8,
-        "name": "Other"
-      },
-      "longitude": 151.205905,
-      "name": "MBE Sydney CBD",
-      "offset": "+11:00",
-      "openingDays": null,
-      "operatingHours": "Sun: Closed, Mon: 09:00-17:00, Tue: 09:00-17:00, Wed: 09:00-17:00, Thu: 09:00-17:00, Fri: 09:00-17:00, Sat: Closed",
-      "packingEnabled": false,
-      "phone": "1300482233",
-      "printingEnabled": false,
-      "products": [
-        {
-          "id": 4,
-          "productname": "Return",
-          "status": true
-        },
-        {
-          "id": 5,
-          "productname": "Send",
-          "status": true
-        }
-      ],
-      "service_type": null,
-      "services": [
-        {
-          "id": 2,
-          "name": "Over the counter"
-        }
-      ],
-      "showonmap": true,
-      "special_instructions": "Return/Sendle Only",
-      "storeDlb": "AU006304",
-      "storeIcon": null,
-      "storeType": "Community",
-      "timezone": "AEDT"
     },
     {
       "address": {
@@ -144598,6 +144818,101 @@
     },
     {
       "address": {
+        "city": "Goulburn",
+        "country": "Australia",
+        "postcode": "2580",
+        "state": "NSW",
+        "street1": "169 Hume St",
+        "street2": null
+      },
+      "availableDelivery": null,
+      "businessHours": [
+        {
+          "close_time": "16:00",
+          "day": "Sunday",
+          "open_time": "10:00"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Monday",
+          "open_time": "Closed"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Tuesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Wednesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Thursday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Friday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Saturday",
+          "open_time": "09:00"
+        }
+      ],
+      "channel": {
+        "active": false,
+        "channel_id": 6,
+        "channel_name": "Community",
+        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
+        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
+        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
+      },
+      "courier": null,
+      "droplocation_id": 10627,
+      "enabled": true,
+      "hubbedlocation_id": 10627,
+      "lastModifiedDate": null,
+      "latitude": -34.7718315,
+      "locationCourierData": null,
+      "locationType": {
+        "id": 6,
+        "name": "Self Storage"
+      },
+      "longitude": 149.6933441,
+      "name": "Kennards Self Storage - Goulburn",
+      "offset": "+11:00",
+      "openingDays": null,
+      "operatingHours": "Sun: 10:00-16:00, Mon: Closed, Tue: 08:30-18:00, Wed: 08:30-18:00, Thu: 08:30-18:00, Fri: 08:30-18:00, Sat: 09:00-17:00",
+      "packingEnabled": false,
+      "phone": "1300482233",
+      "printingEnabled": false,
+      "products": [
+        {
+          "id": 5,
+          "productname": "Send",
+          "status": true
+        }
+      ],
+      "service_type": null,
+      "services": [
+        {
+          "id": 2,
+          "name": "Over the counter"
+        }
+      ],
+      "showonmap": true,
+      "special_instructions": "Active map off",
+      "storeDlb": "AU007635",
+      "storeIcon": null,
+      "storeType": "Community",
+      "timezone": "AEDT"
+    },
+    {
+      "address": {
         "city": "Burleigh Heads",
         "country": "Australia",
         "postcode": "4220",
@@ -158529,6 +158844,111 @@
       "storeIcon": null,
       "storeType": "Community",
       "timezone": "AEDT"
+    },
+    {
+      "address": {
+        "city": "Moorebank",
+        "country": "Australia",
+        "postcode": "2170",
+        "state": "NSW",
+        "street1": "3 Kelso Crescent",
+        "street2": null
+      },
+      "availableDelivery": null,
+      "businessHours": [
+        {
+          "close_time": "18:00",
+          "day": "Monday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Tuesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Wednesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Thursday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "18:00",
+          "day": "Friday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Saturday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "16:00",
+          "day": "Sunday",
+          "open_time": "10:00"
+        }
+      ],
+      "channel": {
+        "active": false,
+        "channel_id": 6,
+        "channel_name": "Community",
+        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
+        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
+        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
+      },
+      "courier": null,
+      "droplocation_id": 13996,
+      "enabled": true,
+      "hubbedlocation_id": 13996,
+      "lastModifiedDate": null,
+      "latitude": -33.9302747,
+      "locationCourierData": null,
+      "locationType": {
+        "id": 6,
+        "name": "Self Storage"
+      },
+      "longitude": 150.9407037,
+      "name": "Kennards Self Storage - Moorebank Parcelpoint",
+      "offset": null,
+      "openingDays": null,
+      "operatingHours": "Mon: 08:30-18:00, Tue: 08:30-18:00, Wed: 08:30-18:00, Thu: 08:30-18:00, Fri: 08:30-18:00, Sat: 09:00-17:00, Sun: 10:00-16:00",
+      "packingEnabled": false,
+      "phone": "+61281077717",
+      "printingEnabled": false,
+      "products": [
+        {
+          "id": 1,
+          "productname": "Click and Collect",
+          "status": true
+        },
+        {
+          "id": 4,
+          "productname": "Return",
+          "status": true
+        },
+        {
+          "id": 5,
+          "productname": "Send",
+          "status": true
+        }
+      ],
+      "service_type": null,
+      "services": [
+        {
+          "id": 2,
+          "name": "Over the counter"
+        }
+      ],
+      "showonmap": true,
+      "special_instructions": "",
+      "storeDlb": "AU009132",
+      "storeIcon": null,
+      "storeType": "Community",
+      "timezone": null
     },
     {
       "address": {
@@ -190422,111 +190842,6 @@
     },
     {
       "address": {
-        "city": "Tamworth",
-        "country": "Australia",
-        "postcode": "2340",
-        "state": "NSW",
-        "street1": "502 Goonoo Goonoo Rd",
-        "street2": null
-      },
-      "availableDelivery": null,
-      "businessHours": [
-        {
-          "close_time": "23:59",
-          "day": "Sunday",
-          "open_time": "00:00"
-        },
-        {
-          "close_time": "23:59",
-          "day": "Monday",
-          "open_time": "00:00"
-        },
-        {
-          "close_time": "23:59",
-          "day": "Tuesday",
-          "open_time": "00:00"
-        },
-        {
-          "close_time": "23:59",
-          "day": "Wednesday",
-          "open_time": "00:00"
-        },
-        {
-          "close_time": "23:59",
-          "day": "Thursday",
-          "open_time": "00:00"
-        },
-        {
-          "close_time": "23:59",
-          "day": "Friday",
-          "open_time": "00:00"
-        },
-        {
-          "close_time": "23:59",
-          "day": "Saturday",
-          "open_time": "00:00"
-        }
-      ],
-      "channel": {
-        "active": false,
-        "channel_id": 6,
-        "channel_name": "Community",
-        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
-        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
-        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
-      },
-      "courier": null,
-      "droplocation_id": 17728,
-      "enabled": true,
-      "hubbedlocation_id": 17728,
-      "lastModifiedDate": null,
-      "latitude": -31.133443,
-      "locationCourierData": null,
-      "locationType": {
-        "id": 8,
-        "name": "Other"
-      },
-      "longitude": 150.9229434,
-      "name": "Ampol Roadhouse Tamworth",
-      "offset": "+11:00",
-      "openingDays": null,
-      "operatingHours": "Sun: 00:00-23:59, Mon: 00:00-23:59, Tue: 00:00-23:59, Wed: 00:00-23:59, Thu: 00:00-23:59, Fri: 00:00-23:59, Sat: 00:00-23:59",
-      "packingEnabled": false,
-      "phone": "1300482233",
-      "printingEnabled": false,
-      "products": [
-        {
-          "id": 1,
-          "productname": "Click and Collect",
-          "status": true
-        },
-        {
-          "id": 3,
-          "productname": "Missed Delivery",
-          "status": true
-        },
-        {
-          "id": 5,
-          "productname": "Send",
-          "status": true
-        }
-      ],
-      "service_type": null,
-      "services": [
-        {
-          "id": 2,
-          "name": "Over the counter"
-        }
-      ],
-      "showonmap": true,
-      "special_instructions": "",
-      "storeDlb": "AU008664",
-      "storeIcon": null,
-      "storeType": "Community",
-      "timezone": "AEDT"
-    },
-    {
-      "address": {
         "city": "Maidenwell",
         "country": "Australia",
         "postcode": "4615",
@@ -194424,116 +194739,6 @@
       "storeIcon": null,
       "storeType": "Community",
       "timezone": "AEST"
-    },
-    {
-      "address": {
-        "city": "St Albans",
-        "country": "Australia",
-        "postcode": "3021",
-        "state": "VIC",
-        "street1": "8 Alfrieda Street",
-        "street2": null
-      },
-      "availableDelivery": null,
-      "businessHours": [
-        {
-          "close_time": "Closed",
-          "day": "Sunday",
-          "open_time": "Closed"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Monday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Tuesday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Wednesday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Thursday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "17:00",
-          "day": "Friday",
-          "open_time": "09:00"
-        },
-        {
-          "close_time": "Closed",
-          "day": "Saturday",
-          "open_time": "Closed"
-        }
-      ],
-      "channel": {
-        "active": false,
-        "channel_id": 6,
-        "channel_name": "Community",
-        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
-        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
-        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
-      },
-      "courier": null,
-      "droplocation_id": 18356,
-      "enabled": true,
-      "hubbedlocation_id": 18356,
-      "lastModifiedDate": null,
-      "latitude": -37.7436788,
-      "locationCourierData": null,
-      "locationType": {
-        "id": 3,
-        "name": "Pharmacy"
-      },
-      "longitude": 144.8009473,
-      "name": "Prime Pharmacy",
-      "offset": "+11:00",
-      "openingDays": null,
-      "operatingHours": "Sun: Closed, Mon: 09:00-17:00, Tue: 09:00-17:00, Wed: 09:00-17:00, Thu: 09:00-17:00, Fri: 09:00-17:00, Sat: Closed",
-      "packingEnabled": false,
-      "phone": "0468862197",
-      "printingEnabled": false,
-      "products": [
-        {
-          "id": 1,
-          "productname": "Click and Collect",
-          "status": true
-        },
-        {
-          "id": 3,
-          "productname": "Missed Delivery",
-          "status": true
-        },
-        {
-          "id": 4,
-          "productname": "Return",
-          "status": true
-        },
-        {
-          "id": 5,
-          "productname": "Send",
-          "status": true
-        }
-      ],
-      "service_type": null,
-      "services": [
-        {
-          "id": 2,
-          "name": "Over the counter"
-        }
-      ],
-      "showonmap": true,
-      "special_instructions": "",
-      "storeDlb": "AU008799",
-      "storeIcon": null,
-      "storeType": "Community",
-      "timezone": "AEDT"
     },
     {
       "address": {
@@ -200602,116 +200807,6 @@
     },
     {
       "address": {
-        "city": "Daylesford",
-        "country": "Australia",
-        "postcode": "3460",
-        "state": "VIC",
-        "street1": "143 Vincent Street",
-        "street2": null
-      },
-      "availableDelivery": null,
-      "businessHours": [
-        {
-          "close_time": "16:00",
-          "day": "Monday",
-          "open_time": "08:00"
-        },
-        {
-          "close_time": "16:00",
-          "day": "Tuesday",
-          "open_time": "08:00"
-        },
-        {
-          "close_time": "16:00",
-          "day": "Wednesday",
-          "open_time": "08:00"
-        },
-        {
-          "close_time": "16:00",
-          "day": "Thursday",
-          "open_time": "08:00"
-        },
-        {
-          "close_time": "16:00",
-          "day": "Friday",
-          "open_time": "08:00"
-        },
-        {
-          "close_time": "16:00",
-          "day": "Saturday",
-          "open_time": "08:00"
-        },
-        {
-          "close_time": "16:00",
-          "day": "Sunday",
-          "open_time": "08:00"
-        }
-      ],
-      "channel": {
-        "active": false,
-        "channel_id": 6,
-        "channel_name": "Community",
-        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
-        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
-        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
-      },
-      "courier": null,
-      "droplocation_id": 20263,
-      "enabled": true,
-      "hubbedlocation_id": 20263,
-      "lastModifiedDate": null,
-      "latitude": -37.3476289,
-      "locationCourierData": null,
-      "locationType": {
-        "id": 0,
-        "name": ""
-      },
-      "longitude": 144.1425254,
-      "name": "Location Import Updated 2",
-      "offset": null,
-      "openingDays": null,
-      "operatingHours": "Mon: 08:00-16:00, Tue: 08:00-16:00, Wed: 08:00-16:00, Thu: 08:00-16:00, Fri: 08:00-16:00, Sat: 08:00-16:00, Sun: 08:00-16:00",
-      "packingEnabled": false,
-      "phone": "765299122",
-      "printingEnabled": false,
-      "products": [
-        {
-          "id": 1,
-          "productname": "Click and Collect",
-          "status": true
-        },
-        {
-          "id": 3,
-          "productname": "Missed Delivery",
-          "status": true
-        },
-        {
-          "id": 4,
-          "productname": "Return",
-          "status": true
-        },
-        {
-          "id": 5,
-          "productname": "Send",
-          "status": true
-        }
-      ],
-      "service_type": null,
-      "services": [
-        {
-          "id": 2,
-          "name": "Over the counter"
-        }
-      ],
-      "showonmap": true,
-      "special_instructions": "",
-      "storeDlb": "AU009379",
-      "storeIcon": null,
-      "storeType": "BP Corporate",
-      "timezone": null
-    },
-    {
-      "address": {
         "city": "Toowoomba",
         "country": "Australia",
         "postcode": "4350",
@@ -201136,6 +201231,116 @@
       "showonmap": true,
       "special_instructions": "",
       "storeDlb": "AU009385",
+      "storeIcon": null,
+      "storeType": "Independent",
+      "timezone": null
+    },
+    {
+      "address": {
+        "city": "Carlingford",
+        "country": "Australia",
+        "postcode": "2118",
+        "state": "NSW",
+        "street1": "1 Thallon Street",
+        "street2": null
+      },
+      "availableDelivery": null,
+      "businessHours": [
+        {
+          "close_time": "17:00",
+          "day": "Monday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Tuesday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Wednesday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Thursday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Friday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Saturday",
+          "open_time": "Closed"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Sunday",
+          "open_time": "Closed"
+        }
+      ],
+      "channel": {
+        "active": false,
+        "channel_id": 6,
+        "channel_name": "Community",
+        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
+        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
+        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
+      },
+      "courier": null,
+      "droplocation_id": 20333,
+      "enabled": true,
+      "hubbedlocation_id": 20333,
+      "lastModifiedDate": null,
+      "latitude": -33.7812507,
+      "locationCourierData": null,
+      "locationType": {
+        "id": 4,
+        "name": "Convenience"
+      },
+      "longitude": 151.0467367,
+      "name": "Carlingford Corner Market",
+      "offset": null,
+      "openingDays": null,
+      "operatingHours": "Mon: 09:00-17:00, Tue: 09:00-17:00, Wed: 09:00-17:00, Thu: 09:00-17:00, Fri: 09:00-17:00, Sat: Closed, Sun: Closed",
+      "packingEnabled": false,
+      "phone": "1300482233",
+      "printingEnabled": false,
+      "products": [
+        {
+          "id": 1,
+          "productname": "Click and Collect",
+          "status": true
+        },
+        {
+          "id": 3,
+          "productname": "Missed Delivery",
+          "status": true
+        },
+        {
+          "id": 4,
+          "productname": "Return",
+          "status": true
+        },
+        {
+          "id": 5,
+          "productname": "Send",
+          "status": true
+        }
+      ],
+      "service_type": null,
+      "services": [
+        {
+          "id": 2,
+          "name": "Over the counter"
+        }
+      ],
+      "showonmap": true,
+      "special_instructions": "",
+      "storeDlb": "AU009386",
       "storeIcon": null,
       "storeType": "Independent",
       "timezone": null
