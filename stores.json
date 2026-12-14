@@ -1,5 +1,5 @@
 {
-  "count": 1949,
+  "count": 1952,
   "source": "https://production-api.hubbed.com.au/v1/hubbed/storelocations",
   "stores": [
     {
@@ -110526,7 +110526,7 @@
         }
       ],
       "showonmap": true,
-      "special_instructions": "Return/Sendle Only",
+      "special_instructions": "",
       "storeDlb": "AU006289",
       "storeIcon": null,
       "storeType": "Community",
@@ -161182,7 +161182,7 @@
         "name": "Newsagent"
       },
       "longitude": 145.299036,
-      "name": "Alchester Lott & TSG",
+      "name": "Alchester Lotto & TSG",
       "offset": "+11:00",
       "openingDays": null,
       "operatingHours": "Sun: Closed, Mon: 08:00-17:30, Tue: 08:00-17:30, Wed: 08:00-17:30, Thu: 08:00-17:30, Fri: 08:00-17:30, Sat: 08:00-16:00",
@@ -184264,6 +184264,16 @@
           "id": 3,
           "productname": "Missed Delivery",
           "status": true
+        },
+        {
+          "id": 4,
+          "productname": "Return",
+          "status": true
+        },
+        {
+          "id": 5,
+          "productname": "Send",
+          "status": true
         }
       ],
       "service_type": null,
@@ -198077,6 +198087,101 @@
     },
     {
       "address": {
+        "city": "Tumut",
+        "country": "Australia",
+        "postcode": "2720",
+        "state": "NSW",
+        "street1": "Unit 1, 194 Snowy Mountains Highway",
+        "street2": null
+      },
+      "availableDelivery": null,
+      "businessHours": [
+        {
+          "close_time": "17:00",
+          "day": "Monday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Tuesday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Wednesday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Thursday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Friday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Saturday",
+          "open_time": "Closed"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Sunday",
+          "open_time": "Closed"
+        }
+      ],
+      "channel": {
+        "active": false,
+        "channel_id": 6,
+        "channel_name": "Community",
+        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
+        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
+        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
+      },
+      "courier": null,
+      "droplocation_id": 19309,
+      "enabled": true,
+      "hubbedlocation_id": 19309,
+      "lastModifiedDate": null,
+      "latitude": -35.3059016,
+      "locationCourierData": null,
+      "locationType": {
+        "id": 8,
+        "name": "Other"
+      },
+      "longitude": 148.2017282,
+      "name": "Tumut Freight Service",
+      "offset": null,
+      "openingDays": null,
+      "operatingHours": "Mon: 09:00-17:00, Tue: 09:00-17:00, Wed: 09:00-17:00, Thu: 09:00-17:00, Fri: 09:00-17:00, Sat: Closed, Sun: Closed",
+      "packingEnabled": false,
+      "phone": "1300482233",
+      "printingEnabled": false,
+      "products": [
+        {
+          "id": 3,
+          "productname": "Missed Delivery",
+          "status": true
+        }
+      ],
+      "service_type": null,
+      "services": [
+        {
+          "id": 2,
+          "name": "Over the counter"
+        }
+      ],
+      "showonmap": true,
+      "special_instructions": "",
+      "storeDlb": "AU009312",
+      "storeIcon": null,
+      "storeType": "TOLL Depot",
+      "timezone": null
+    },
+    {
+      "address": {
         "city": "Glenthompson",
         "country": "Australia",
         "postcode": "3293",
@@ -203727,6 +203832,116 @@
     },
     {
       "address": {
+        "city": "Victoria Park",
+        "country": "Australia",
+        "postcode": "6100",
+        "state": "WA",
+        "street1": "325 Albany Highway",
+        "street2": null
+      },
+      "availableDelivery": null,
+      "businessHours": [
+        {
+          "close_time": "17:00",
+          "day": "Monday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Tuesday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Wednesday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Thursday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Friday",
+          "open_time": "09:00"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Saturday",
+          "open_time": "Closed"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Sunday",
+          "open_time": "Closed"
+        }
+      ],
+      "channel": {
+        "active": false,
+        "channel_id": 6,
+        "channel_name": "Community",
+        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
+        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
+        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
+      },
+      "courier": null,
+      "droplocation_id": 20957,
+      "enabled": true,
+      "hubbedlocation_id": 20957,
+      "lastModifiedDate": null,
+      "latitude": -31.9731551,
+      "locationCourierData": null,
+      "locationType": {
+        "id": 8,
+        "name": "Other"
+      },
+      "longitude": 115.8960964,
+      "name": "Westcoast Repairs - Mobile Phone Repair Victoria Park",
+      "offset": null,
+      "openingDays": null,
+      "operatingHours": "Mon: 09:00-17:00, Tue: 09:00-17:00, Wed: 09:00-17:00, Thu: 09:00-17:00, Fri: 09:00-17:00, Sat: Closed, Sun: Closed",
+      "packingEnabled": false,
+      "phone": "1300482233",
+      "printingEnabled": false,
+      "products": [
+        {
+          "id": 1,
+          "productname": "Click and Collect",
+          "status": true
+        },
+        {
+          "id": 3,
+          "productname": "Missed Delivery",
+          "status": true
+        },
+        {
+          "id": 4,
+          "productname": "Return",
+          "status": true
+        },
+        {
+          "id": 5,
+          "productname": "Send",
+          "status": true
+        }
+      ],
+      "service_type": null,
+      "services": [
+        {
+          "id": 2,
+          "name": "Over the counter"
+        }
+      ],
+      "showonmap": true,
+      "special_instructions": "",
+      "storeDlb": "AU009436",
+      "storeIcon": null,
+      "storeType": "Independent",
+      "timezone": null
+    },
+    {
+      "address": {
         "city": "Toongabbie",
         "country": "Australia",
         "postcode": "2146",
@@ -203831,6 +204046,111 @@
       "showonmap": true,
       "special_instructions": "",
       "storeDlb": "AU009441",
+      "storeIcon": null,
+      "storeType": "Independent",
+      "timezone": null
+    },
+    {
+      "address": {
+        "city": "Augathella",
+        "country": "Australia",
+        "postcode": "4477",
+        "state": "QLD",
+        "street1": "72 Main Street",
+        "street2": null
+      },
+      "availableDelivery": null,
+      "businessHours": [
+        {
+          "close_time": "17:00",
+          "day": "Monday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Tuesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Wednesday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Thursday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "17:00",
+          "day": "Friday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "12:00",
+          "day": "Saturday",
+          "open_time": "08:30"
+        },
+        {
+          "close_time": "Closed",
+          "day": "Sunday",
+          "open_time": "Closed"
+        }
+      ],
+      "channel": {
+        "active": false,
+        "channel_id": 6,
+        "channel_name": "Community",
+        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
+        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
+        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
+      },
+      "courier": null,
+      "droplocation_id": 21187,
+      "enabled": true,
+      "hubbedlocation_id": 21187,
+      "lastModifiedDate": null,
+      "latitude": -25.7958237,
+      "locationCourierData": null,
+      "locationType": {
+        "id": 4,
+        "name": "Convenience"
+      },
+      "longitude": 146.5841528,
+      "name": "Augathella Friendly Grocer",
+      "offset": null,
+      "openingDays": null,
+      "operatingHours": "Mon: 08:30-17:00, Tue: 08:30-17:00, Wed: 08:30-17:00, Thu: 08:30-17:00, Fri: 08:30-17:00, Sat: 08:30-12:00, Sun: Closed",
+      "packingEnabled": false,
+      "phone": "1300482233",
+      "printingEnabled": false,
+      "products": [
+        {
+          "id": 1,
+          "productname": "Click and Collect",
+          "status": true
+        },
+        {
+          "id": 3,
+          "productname": "Missed Delivery",
+          "status": true
+        },
+        {
+          "id": 5,
+          "productname": "Send",
+          "status": true
+        }
+      ],
+      "service_type": null,
+      "services": [
+        {
+          "id": 2,
+          "name": "Over the counter"
+        }
+      ],
+      "showonmap": true,
+      "special_instructions": "",
+      "storeDlb": "AU009443",
       "storeIcon": null,
       "storeType": "Independent",
       "timezone": null
