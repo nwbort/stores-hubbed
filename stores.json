@@ -1,5 +1,5 @@
 {
-  "count": 1950,
+  "count": 1949,
   "source": "https://production-api.hubbed.com.au/v1/hubbed/storelocations",
   "stores": [
     {
@@ -162392,116 +162392,6 @@
     },
     {
       "address": {
-        "city": "Petersham",
-        "country": "Australia",
-        "postcode": "2049",
-        "state": "NSW",
-        "street1": "80 Audley St",
-        "street2": null
-      },
-      "availableDelivery": null,
-      "businessHours": [
-        {
-          "close_time": "16:30",
-          "day": "Sunday",
-          "open_time": "08:30"
-        },
-        {
-          "close_time": "18:00",
-          "day": "Monday",
-          "open_time": "08:00"
-        },
-        {
-          "close_time": "18:00",
-          "day": "Tuesday",
-          "open_time": "08:00"
-        },
-        {
-          "close_time": "18:00",
-          "day": "Wednesday",
-          "open_time": "08:00"
-        },
-        {
-          "close_time": "18:00",
-          "day": "Thursday",
-          "open_time": "08:00"
-        },
-        {
-          "close_time": "18:00",
-          "day": "Friday",
-          "open_time": "08:00"
-        },
-        {
-          "close_time": "18:00",
-          "day": "Saturday",
-          "open_time": "08:00"
-        }
-      ],
-      "channel": {
-        "active": false,
-        "channel_id": 6,
-        "channel_name": "Community",
-        "logo": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/parcelpoint-p.png",
-        "marker_active": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-active-new.png",
-        "marker_inactive": "https://d2dlvq2n7741dv.cloudfront.net/assets/png/HubbedLogo-inactive-new.png"
-      },
-      "courier": null,
-      "droplocation_id": 14522,
-      "enabled": true,
-      "hubbedlocation_id": 14522,
-      "lastModifiedDate": null,
-      "latitude": -33.8960336,
-      "locationCourierData": null,
-      "locationType": {
-        "id": 1,
-        "name": "Newsagent"
-      },
-      "longitude": 151.1538492,
-      "name": "Petersham Tobacconist",
-      "offset": "+11:00",
-      "openingDays": null,
-      "operatingHours": "Sun: 08:30-16:30, Mon: 08:00-18:00, Tue: 08:00-18:00, Wed: 08:00-18:00, Thu: 08:00-18:00, Fri: 08:00-18:00, Sat: 08:00-18:00",
-      "packingEnabled": false,
-      "phone": "1300482233",
-      "printingEnabled": false,
-      "products": [
-        {
-          "id": 1,
-          "productname": "Click and Collect",
-          "status": true
-        },
-        {
-          "id": 3,
-          "productname": "Missed Delivery",
-          "status": true
-        },
-        {
-          "id": 4,
-          "productname": "Return",
-          "status": true
-        },
-        {
-          "id": 5,
-          "productname": "Send",
-          "status": true
-        }
-      ],
-      "service_type": null,
-      "services": [
-        {
-          "id": 2,
-          "name": "Over the counter"
-        }
-      ],
-      "showonmap": true,
-      "special_instructions": "",
-      "storeDlb": "AU007950",
-      "storeIcon": null,
-      "storeType": "Community",
-      "timezone": "AEDT"
-    },
-    {
-      "address": {
         "city": "Guildford",
         "country": "Australia",
         "postcode": "2161",
@@ -204127,32 +204017,32 @@
       "availableDelivery": null,
       "businessHours": [
         {
-          "close_time": "19:00",
+          "close_time": "18:00",
           "day": "Monday",
           "open_time": "09:30"
         },
         {
-          "close_time": "19:00",
+          "close_time": "18:00",
           "day": "Tuesday",
           "open_time": "09:30"
         },
         {
-          "close_time": "19:00",
+          "close_time": "18:00",
           "day": "Wednesday",
           "open_time": "09:30"
         },
         {
-          "close_time": "19:30",
+          "close_time": "18:00",
           "day": "Thursday",
           "open_time": "09:30"
         },
         {
-          "close_time": "19:00",
+          "close_time": "18:00",
           "day": "Friday",
           "open_time": "09:30"
         },
         {
-          "close_time": "19:00",
+          "close_time": "18:00",
           "day": "Saturday",
           "open_time": "09:30"
         },
@@ -204185,7 +204075,7 @@
       "name": "Alpha Mobile",
       "offset": null,
       "openingDays": null,
-      "operatingHours": "Mon: 09:30-19:00, Tue: 09:30-19:00, Wed: 09:30-19:00, Thu: 09:30-19:30, Fri: 09:30-19:00, Sat: 09:30-19:00, Sun: 10:00-17:00",
+      "operatingHours": "Mon: 09:30-18:00, Tue: 09:30-18:00, Wed: 09:30-18:00, Thu: 09:30-18:00, Fri: 09:30-18:00, Sat: 09:30-18:00, Sun: 10:00-17:00",
       "packingEnabled": false,
       "phone": "1300482233",
       "printingEnabled": false,
