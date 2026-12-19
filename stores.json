@@ -166927,17 +166927,17 @@
           "open_time": "10:00"
         },
         {
-          "close_time": "18:30",
+          "close_time": "18:00",
           "day": "Monday",
           "open_time": "09:00"
         },
         {
-          "close_time": "18:30",
+          "close_time": "18:00",
           "day": "Tuesday",
           "open_time": "09:00"
         },
         {
-          "close_time": "18:30",
+          "close_time": "18:00",
           "day": "Wednesday",
           "open_time": "09:00"
         },
@@ -166947,7 +166947,7 @@
           "open_time": "09:00"
         },
         {
-          "close_time": "18:30",
+          "close_time": "18:00",
           "day": "Friday",
           "open_time": "09:00"
         },
@@ -166980,7 +166980,7 @@
       "name": "The Lott Armstrong Creek",
       "offset": "+11:00",
       "openingDays": null,
-      "operatingHours": "Sun: 10:00-16:00, Mon: 09:00-18:30, Tue: 09:00-18:30, Wed: 09:00-18:30, Thu: 09:00-18:30, Fri: 09:00-18:30, Sat: 09:00-18:00",
+      "operatingHours": "Sun: 10:00-16:00, Mon: 09:00-18:00, Tue: 09:00-18:00, Wed: 09:00-18:00, Thu: 09:00-18:30, Fri: 09:00-18:00, Sat: 09:00-18:00",
       "packingEnabled": false,
       "phone": "1300482233",
       "printingEnabled": false,
